@@ -1,0 +1,20 @@
+{
+	"main": "dist/_worker.js/index.js",
+	"name": "flowlist",
+  "compatibility_date": "2026-01-02",
+  "compatibility_flags": [
+    "nodejs_compat",
+    "global_fetch_strictly_public"
+  ],
+	"assets": {
+		"binding": "ASSETS",
+		"directory": "./dist"
+	},
+	"observability": {
+    "enabled": true
+  },
+  "vars":{
+    "ASTRO_DB_REMOTE_URL" : "libsql://flowlist-db-eng-sajjadev.aws-eu-west-1.turso.io",
+    "ASTRO_DB_APP_TOKEN" : "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJhIjoicnciLCJpYXQiOjE3NjczMzU2MTgsImlkIjoiNmY2NmYzYjktYTgyYi00N2NmLTliMWMtMzRjOTM3NmZjMGFmIiwicmlkIjoiOThiMDM1ODMtOTI5OC00NjA0LWFiN2ItOWZhNTI3NDM5OTUxIn0.m3QeYexQA_lR2nNkBy0RrpjynjUAYSV09QXlfDYhApKWCQiL7Cb_ppROdDCUkMbykYZoh6DpJWIkNeqqDH3UDw"
+  }
+}
